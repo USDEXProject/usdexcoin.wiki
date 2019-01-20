@@ -14,10 +14,10 @@
 - [Introduction](#Introduction)
 - [Technology Roadmap](#Technology-Roadmap)
 - [Distribution Plan](#Distribution-Plan)
-- [Usdex is a PoS](#Usdex-is-a-PoS)
+- [USDEX is a PoS](#Usdex-is-a-PoS)
 - [Key Advantages of Proof of Stake](#Key-Advantages-of-Proof-of-Stake)
 - [USDEX Coin Minting](#Usdex-Coin-Minting)
-- [Usdex ecosystems](#Usdex-ecosystems)
+- [USDEX ecosystems](#Usdex-ecosystems)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
